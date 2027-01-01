@@ -1,0 +1,38 @@
+# Local .terraform directories (contains large provider binaries and modules)
+**/.terraform/*
+
+# .tfstate files (contain sensitive infrastructure details and secrets)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which likely contain sensitive data/passwords
+*.tfvars
+*.tfvars.json
+
+# Ignore override files (usually used to override resources locally)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore transient lock info files created by terraform apply
+.terraform.tfstate.lock.info
+
+# Ignore saved plan files (if you run terraform plan -out=tfplan)
+*.tfplan
+*tfplan*
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# SSH keys, private keys, and certificates
+*.pem
+*.key
+*.pub
+id_rsa*
+id_ed25519*
